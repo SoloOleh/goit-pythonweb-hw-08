@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "contacts-api"
+version = "0.1.0"
+description = "Simple FastAPI Contacts CRUD with PostgreSQL and SQLAlchemy (beginner-friendly)"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+sqlalchemy = "^2.0.31"
+psycopg = {version = "^3.2.1", extras=["binary"]}
+pydantic = {version = "^2.11.0", extras = ["email"]}
+python-dotenv = "^1.0.1"
+alembic = "^1.13.2"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.5.6"
+black = "^24.8.0"
+
+[tool.ruff]
+line-length = 100
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
